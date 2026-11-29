@@ -1,3 +1,3 @@
-https://github.com/presnyakoff/posmotri_v_okno-ad
+https://github.com/presnyakoff/posmotri-v-okno-ad
 
 Верстаем одностраничный сайт с псевдоэлементами
